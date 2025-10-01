@@ -1,0 +1,16 @@
+body{
+    background-image: url(img2.jpg);
+}
+.first{
+       background-color: darksalmon;
+       width: 70%;
+       height: 700px;
+       margin: auto;
+
+}
+ul{
+    list-style-type: none;
+}
+h1{
+    text-align: center;
+}

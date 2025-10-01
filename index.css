@@ -1,0 +1,38 @@
+img {
+    width: 30px;
+    display: block;
+    margin: auto;
+}
+
+div.container {
+    background-color: blue;
+    padding: 80px 0;
+    width: 25%;
+    margin: auto;
+}
+
+div.child {
+    background-color: brown;
+    padding: 40px;
+}
+
+div#daughter {ur
+    background-color: darkgreen;
+    padding: 30px;
+}
+
+body {
+    margin: 0;
+    background-color: #1b1b32;
+}
+
+/* *{
+     font-size: 50px;
+} */
+h3,
+h4,
+h5 {
+    color: red;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}

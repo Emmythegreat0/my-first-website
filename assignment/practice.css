@@ -1,0 +1,42 @@
+*{
+   margin: 0;
+   padding: 0;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+     border: 2px solid black;
+}
+p{
+   color: aqua;
+   padding: 20px;
+   margin: 20px;
+   border: 2px solid black;
+}
+.bush{
+      background-color: blueviolet;
+      color: black;
+}
+#bush{
+      color: brown;
+}
+.par1,.par2{
+            color: blue;
+}
+.bush{
+      color: black;
+}
+#bush{
+      color: brown;
+}
+.par1,.par2{
+            color: blue;
+}
+.descendant p{
+    font-size: 1.5rem;
+    color: cadetblue;
+}
+.descendant > p{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     color: blue;
+}
+

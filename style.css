@@ -1,0 +1,42 @@
+h1{
+    background-color:red;
+    text-align: center;
+    margin: auto;
+    padding: 50px;
+    width: 400px;
+}
+h2{
+    background-color: blue;
+    padding: 30px;
+    width: 50%;
+    margin: 100px auto;
+    height: 50px;
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: brown;
+    text-decoration-thickness: 10px;
+    text-decoration: line-through,solid,yellow,10px;
+}
+body{
+    margin: 0;
+}
+p{
+  
+  margin: 50px auto;
+  padding: 50px 60px;
+  width: 300px;
+  box box-sizing: border-box;
+  max-width: 400%;
+  text-transform: uppercase;
+  letter-spacing:5px;
+  word-spacing:10px;
+  line-height: 100px;
+  text-indent: 50px;
+  text-shadow: 5px 5px 10px  red:
+
+
+
+
+
+
+}
